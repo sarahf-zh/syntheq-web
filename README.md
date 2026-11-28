@@ -6,6 +6,9 @@
 
 > **Mission:** To provide a scalable, validated, and ethical framework to make data-driven decisions that build healthier and more equitable communities for everyone.
 
+### Publication
+
+A research paper based on project SynthEquity is published at [https://dl.acm.org/doi/10.1007/978-3-032-35387-0_25](https://dl.acm.org/doi/10.1007/978-3-032-35387-0_25) and [https://link.springer.com/chapter/10.1007/978-3-032-35387-0_25](https://link.springer.com/chapter/10.1007/978-3-032-35387-0_25) as part of the [2026 AIiH International Conference](https://aiih.cc/detailed-programme-2026/) proceedings.
 ---
 
 ## 📸 Main UI

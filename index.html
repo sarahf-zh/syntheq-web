@@ -239,7 +239,6 @@
             padding: 0;
             position: relative; 
             background: #cbd5e1;
-            /* Flexbox removed since we are using a full image now */
         }
 
         /* --- Architecture --- */
@@ -252,10 +251,9 @@
             box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
             border: 1px dashed var(--primary-blue);
             min-height: 250px; 
-            /* ▼▼▼ CHANGE THESE LINES ▼▼▼ */
-            display: flex;             /* Enables Flexbox */
-            justify-content: center;   /* Centers horizontally */
-            align-items: center;       /* Centers vertically */
+            display: flex;             
+            justify-content: center;   
+            align-items: center;       
             overflow: hidden;
         }
 
@@ -295,6 +293,37 @@
         .feature-card h3 { margin-bottom: 0.3rem; color: var(--deep-navy); font-weight: 700; font-size: 1.1rem; }
         .feature-card p { font-size: 0.95rem; }
 
+        /* --- Publication --- */
+        .publication-section { background-color: #f8fafc; }
+
+        .publication-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-left: 5px solid var(--primary-blue);
+            border-radius: 12px;
+            padding: 1.5rem 2rem;
+            max-width: 900px;
+            margin: 0 auto;
+            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+        }
+
+        .publication-card p {
+            color: var(--text-main);
+            font-size: 1rem;
+            line-height: 1.65;
+        }
+
+        .publication-card a {
+            color: var(--primary-blue);
+            font-weight: 600;
+            text-decoration: none;
+            word-break: break-word;
+        }
+
+        .publication-card a:hover {
+            text-decoration: underline;
+        }
+
         /* Footer */
         footer {
             padding: 1.5rem; 
@@ -320,8 +349,9 @@
             </a>
             <div class="nav-links">
                 <a href="#author">About</a>
-                <a href="#problem">Problem & Solution</a>
+                <a href="#problem">Problem &amp; Solution</a>
                 <a href="#architecture">Architecture</a>
+                <a href="#publication">Publication</a>
             </div>
         </nav>
     </header>
@@ -439,8 +469,26 @@
         </div>
     </section>
 
+    <section class="publication-section" id="publication">
+        <div class="container">
+            <div class="section-header">
+                <h2>Publication</h2>
+                <div class="divider"></div>
+            </div>
+
+            <div class="publication-card">
+                <p>
+                    A research paper based on project SynthEquity is published at
+                    <a href="https://dl.acm.org/doi/10.1007/978-3-032-35387-0_25" target="_blank" rel="noopener noreferrer">https://dl.acm.org/doi/10.1007/978-3-032-35387-0_25</a>
+                    and
+                    <a href="https://link.springer.com/chapter/10.1007/978-3-032-35387-0_25" target="_blank" rel="noopener noreferrer">https://link.springer.com/chapter/10.1007/978-3-032-35387-0_25</a> as part of the <a href="https://aiih.cc/detailed-programme-2026/" target="_blank" rel="noopener noreferrer">2026 AIiH International Conference</a> proceedings.
+                </p>
+            </div>
+        </div>
+    </section>
+
     <footer>
-        <p>&copy; 2025 SynthEquity Project. Built with React, Vite & Python.</p>
+        <p>&copy; 2025 SynthEquity Project. Built with React, Vite &amp; Python.</p>
     </footer>
 
 </body>
