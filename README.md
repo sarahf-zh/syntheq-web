@@ -8,7 +8,7 @@
 
 ### Publication
 
-A research paper **SynthEquity: A Privacy-Preserving Computational Framework for Identifying and Mitigating Medical Deserts Using Generative AI** *Sarah Zhou (Castilleja School)* is presented at the [2026 AIiH (AI in Health) International Conference](https://aiih.cc/detailed-programme-2026/). Read the published paper on [Springer Link](https://link.springer.com/chapter/10.1007/978-3-032-35387-0_25) or [ACM Digital Library](https://dl.acm.org/doi/10.1007/978-3-032-35387-0_25) (DOI: `10.1007/978-3-032-35387-0_25`).
+A research paper **[SynthEquity: A Privacy-Preserving Computational Framework for Identifying and Mitigating Medical Deserts Using Generative AI](https://link.springer.com/chapter/10.1007/978-3-032-35387-0_25)** *Sarah Zhou (Castilleja School)* is presented at the [2026 AIiH (AI in Health) International Conference](https://aiih.cc/detailed-programme-2026/). The paper is published in the Springer *Lecture Notes in Computer Science* proceedings and indexed in the [ACM Digital Library](https://dl.acm.org/doi/10.1007/978-3-032-35387-0_25); DOI: `10.1007/978-3-032-35387-0_25`.
 
 ---
 
